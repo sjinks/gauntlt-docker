@@ -1,4 +1,4 @@
-FROM kalilinux/kali-rolling:latest@sha256:007d88a0c53beea522372fcb259cf07e2134e1fbeb10ac5dcfdaf2b56a3ee8cd
+FROM kalilinux/kali-rolling:latest@sha256:a79b63a1439fb97f56f1029996d85769660f739127ea1137e7f633b95aed9b93
 
 ENV DEBIAN_FRONTEND=noninteractive
 
